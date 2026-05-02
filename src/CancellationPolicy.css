@@ -1,0 +1,49 @@
+.cancellation-policy-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  min-height: 100vh;
+}
+
+.cancellation-policy-back-btn {
+  padding: 10px 20px;
+  margin-bottom: 30px;
+  background-color: #f0f0f0;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  color: #333;
+}
+
+.cancellation-policy-back-btn:hover {
+  background-color: #e0e0e0;
+}
+
+.cancellation-policy-title {
+  font-size: 42px;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.cancellation-policy-content {
+  line-height: 1.8;
+}
+
+.cancellation-policy-text {
+  font-size: 15px;
+  color: #666;
+  margin-bottom: 20px;
+  text-align: justify;
+}
+
+.cancellation-policy-link {
+  color: #007bff;
+  text-decoration: none;
+}
+
+.cancellation-policy-link:hover {
+  text-decoration: underline;
+}

@@ -5,92 +5,50 @@ import dailyessentialimg from './dailyessentialimg.webp';
 import chillipowderimg from './chillipowderimg.webp';
 import giftvellankiimg from './giftvellankiimg.webp';
 import { useNavigate } from 'react-router-dom';
+import './FoodGallery.css';
 
 function FoodGallery() {
   const navigate = useNavigate();
 
-  const containerStyle = {
-    padding: '50px',
-    background: 'white'
-  };
-
-  const rowStyle = {
-    display: 'flex',
-    gap: '20px',
-    marginBottom: '20px'
-  };
-
-  const itemStyle = {
-    flex: 1,
-    position: 'relative'
-  };
-
-  const imageStyle = {
-    width: '100%',
-    height: '300px',
-    cursor: 'pointer'
-  };
-
-  const textStyle = {
-    position: 'absolute',
-    top: '40%',
-    left: '50%',
-    transform: 'translate(-50%, -50%)',
-    color: 'white',
-    fontSize: '24px'
-  };
-
-  const buttonStyle = {
-    position: 'absolute',
-    top: '60%',
-    left: '50%',
-    transform: 'translateX(-50%)',
-    background: 'white',
-    color: 'black',
-    border: 'none',
-    padding: '10px 20px',
-    cursor: 'pointer'
-  };
-
   return (
-    <div style={containerStyle}>
-      <div style={rowStyle}>
-        <div style={itemStyle}>
-          <img src={sweetimg} alt="Sweets" style={imageStyle} onClick={() => navigate('/sweets')} />
-          <div style={textStyle}>Sweets</div>
-          <button onClick={() => navigate('/sweets')} style={buttonStyle}>Shop Now</button>
+    <div className="food-gallery-container">
+      <div className="food-gallery-row">
+        <div className="food-gallery-item">
+          <img src={sweetimg} alt="Sweets" className="food-gallery-image" onClick={() => navigate('/sweets')} />
+          <div className="food-gallery-text">Sweets</div>
+          <button onClick={() => navigate('/sweets')} className="food-gallery-button">Shop Now</button>
         </div>
 
-        <div style={itemStyle}>
-          <img src={namkeenimg} alt="Namkeen" style={imageStyle} onClick={() => navigate('/namkeen')} />
-          <div style={textStyle}>Namkeen</div>
-          <button onClick={() => navigate('/namkeen')} style={buttonStyle}>Shop Now</button>
+        <div className="food-gallery-item">
+          <img src={namkeenimg} alt="Namkeen" className="food-gallery-image" onClick={() => navigate('/namkeen')} />
+          <div className="food-gallery-text">Namkeen</div>
+          <button onClick={() => navigate('/namkeen')} className="food-gallery-button">Shop Now</button>
         </div>
 
-        <div style={itemStyle}>
-          <img src={picklesimg} alt="Pickles" style={imageStyle} onClick={() => navigate('/pickles')} />
-          <div style={textStyle}>Pickles</div>
-          <button onClick={() => navigate('/pickles')} style={buttonStyle}>Shop Now</button>
+        <div className="food-gallery-item">
+          <img src={picklesimg} alt="Pickles" className="food-gallery-image" onClick={() => navigate('/pickles')} />
+          <div className="food-gallery-text">Pickles</div>
+          <button onClick={() => navigate('/pickles')} className="food-gallery-button">Shop Now</button>
         </div>
       </div>
 
-      <div style={rowStyle}>
-        <div style={itemStyle}>
-          <img src={dailyessentialimg} alt="Daily Essential" style={imageStyle} onClick={() => navigate('/daily-essentials')} />
-          <div style={textStyle}>Daily Essential</div>
-          <button onClick={() => navigate('/daily-essentials')} style={buttonStyle}>Shop Now</button>
+      <div className="food-gallery-row">
+        <div className="food-gallery-item">
+          <img src={dailyessentialimg} alt="Daily Essential" className="food-gallery-image" onClick={() => navigate('/daily-essentials')} />
+          <div className="food-gallery-text">Daily Essential</div>
+          <button onClick={() => navigate('/daily-essentials')} className="food-gallery-button">Shop Now</button>
         </div>
 
-        <div style={itemStyle}>
-          <img src={chillipowderimg} alt="Chilli Powder" style={imageStyle} onClick={() => navigate('/chilli-powder')} />
-          <div style={textStyle}>Chilli Powder</div>
-          <button onClick={() => navigate('/chilli-powder')} style={buttonStyle}>Shop Now</button>
+        <div className="food-gallery-item">
+          <img src={chillipowderimg} alt="Chilli Powder" className="food-gallery-image" onClick={() => navigate('/chilli-powder')} />
+          <div className="food-gallery-text">Chilli Powder</div>
+          <button onClick={() => navigate('/chilli-powder')} className="food-gallery-button">Shop Now</button>
         </div>
 
-        <div style={itemStyle}>
-          <img src={giftvellankiimg} alt="Gift" style={imageStyle} onClick={() => navigate('/gift-packs')} />
-          <div style={textStyle}>Gift</div>
-          <button onClick={() => navigate('/gift-packs')} style={buttonStyle}>Shop Now</button>
+        <div className="food-gallery-item">
+          <img src={giftvellankiimg} alt="Gift" className="food-gallery-image" onClick={() => navigate('/gift-packs')} />
+          <div className="food-gallery-text">Gift</div>
+          <button onClick={() => navigate('/gift-packs')} className="food-gallery-button">Shop Now</button>
         </div>
       </div>
     </div>

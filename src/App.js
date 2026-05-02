@@ -1,5 +1,6 @@
-import React from 'react';
+import React, { useState, useEffect } from 'react';
 import vellankilogo from './vellankilogo.avif';
+import popupImage from './popup.webp';
 import Navbar from './Navbar';
 import AppRoutes from './routes/routes';
 import 'bootstrap-icons/font/bootstrap-icons.css';
@@ -10,9 +11,39 @@ import { CartProvider, useCart } from './CartContext';
 function AppContent() {
   const navigate = useNavigate();
   const { getTotalItems } = useCart();
+  const [showPopup, setShowPopup] = useState(false);
+
+  useEffect(() => {
+    setShowPopup(true);
+  }, []);
+
+  const handleProfileClick = () => {
+    const currentUser = localStorage.getItem('currentUser');
+    if (currentUser) {
+      navigate('/profile');
+    } else {
+      navigate('/login');
+    }
+  };
+
+  const handleClosePopup = () => {
+    setShowPopup(false);
+    navigate('/');
+  };
 
   return (
     <div className="app-container">
+      {showPopup && (
+        <div className="popup-overlay" onClick={handleClosePopup}>
+          <div className="popup-content" onClick={(e) => e.stopPropagation()}>
+            <button className="popup-close" onClick={handleClosePopup}>
+              ×
+            </button>
+            <img src={popupImage} alt="Popup" className="popup-image" />
+          </div>
+        </div>
+      )}
+
       <header className="header">
         <p className="header-text">We are accepting orders to UK now</p>
       </header>
@@ -21,32 +52,17 @@ function AppContent() {
         <img 
           src={vellankilogo} 
           alt="Logo" 
-          className="logo" 
-          onClick={() => navigate('/')}
-          style={{ cursor: 'pointer' }}
+          className="logo logo-clickable" 
+          onClick={() => setShowPopup(true)}
         />
         
         <div className="icon-container">
-          <i className="bi bi-person login-icon" onClick={() => navigate('/login')}></i>
+          <i className="bi bi-person login-icon" onClick={handleProfileClick}></i>
           <i className="bi bi-search search-icon" onClick={() => navigate('/search')}></i>
-          <div style={{ position: 'relative', display: 'inline-block' }}>
+          <div className="cart-badge-container">
             <i className="bi bi-cart cart-icon" onClick={() => navigate('/cart')}></i>
             {getTotalItems() > 0 && (
-              <span style={{
-                position: 'absolute',
-                top: '-8px',
-                right: '-8px',
-                backgroundColor: '#dc3545',
-                color: 'white',
-                borderRadius: '50%',
-                width: '20px',
-                height: '20px',
-                display: 'flex',
-                alignItems: 'center',
-                justifyContent: 'center',
-                fontSize: '12px',
-                fontWeight: 'bold'
-              }}>
+              <span className="cart-badge">
                 {getTotalItems()}
               </span>
             )}

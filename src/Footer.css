@@ -1,0 +1,115 @@
+.footer-top {
+  background: #d32f2f;
+  color: white;
+  padding: 20px 0;
+}
+
+.footer-top-container {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.footer-icon-section {
+  text-align: center;
+}
+
+.footer-icon {
+  font-size: 32px;
+  margin-bottom: 8px;
+  display: block;
+}
+
+.footer-icon-title {
+  font-size: 14px;
+  margin: 5px 0;
+}
+
+.footer-bottom {
+  background: #333;
+  padding: 50px 0;
+}
+
+.footer-bottom-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.footer-content {
+  display: flex;
+  gap: 50px;
+}
+
+.footer-column {
+  flex: 1;
+}
+
+.footer-description {
+  font-size: 16px;
+  color: #ccc;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.footer-brand {
+  font-size: 20px;
+  font-weight: bold;
+  color: white;
+}
+
+.footer-heading {
+  font-size: 18px;
+  font-weight: bold;
+  color: white;
+  margin-bottom: 20px;
+}
+
+.footer-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-list-item {
+  margin-bottom: 8px;
+}
+
+.footer-link {
+  color: #ccc;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.footer-link:hover {
+  color: white;
+}
+
+.footer-newsletter-text {
+  font-size: 14px;
+  color: #ccc;
+  margin-bottom: 20px;
+}
+
+.footer-input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+.footer-button {
+  background: #d32f2f;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.footer-button:hover {
+  background: #b71c1c;
+}

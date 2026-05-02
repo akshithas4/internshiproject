@@ -1,0 +1,407 @@
+/* Cart Styles */
+.cart-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.cart-title {
+  font-size: 32px;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.cart-empty {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.cart-continue-btn {
+  padding: 12px 24px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.cart-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 40px;
+}
+
+.cart-table-header {
+  background-color: #f8f9fa;
+  padding: 15px;
+  text-align: left;
+  font-weight: 600;
+  border-bottom: 2px solid #dee2e6;
+}
+
+.cart-table-header-right {
+  background-color: #f8f9fa;
+  padding: 15px;
+  text-align: right;
+  font-weight: 600;
+  border-bottom: 2px solid #dee2e6;
+}
+
+.cart-table-cell {
+  padding: 20px 15px;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.cart-table-cell-right {
+  padding: 20px 15px;
+  border-bottom: 1px solid #f0f0f0;
+  text-align: right;
+}
+
+.cart-product-info {
+  display: flex;
+  align-items: center;
+}
+
+.cart-product-image {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 6px;
+  margin-right: 15px;
+}
+
+.cart-product-name {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+
+.cart-product-size {
+  font-size: 14px;
+  color: #666;
+}
+
+.cart-product-price {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.cart-quantity-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.cart-quantity-btn {
+  width: 30px;
+  height: 30px;
+  border: 1px solid #ddd;
+  background-color: white;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.cart-quantity-value {
+  font-size: 16px;
+  font-weight: 600;
+  padding: 5px 10px;
+}
+
+.cart-remove-btn {
+  background: none;
+  border: none;
+  color: #dc3545;
+  cursor: pointer;
+  font-size: 12px;
+  text-decoration: underline;
+  margin-top: 8px;
+}
+
+.cart-summary-container {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 30px;
+}
+
+.cart-summary {
+  width: 350px;
+}
+
+.cart-subtotal {
+  display: flex;
+  justify-content: space-between;
+  padding-top: 15px;
+  border-top: 2px solid #333;
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.cart-weight {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 12px;
+  font-size: 15px;
+  color: #666;
+}
+
+.cart-tax-info {
+  font-size: 12px;
+  color: #666;
+  margin-bottom: 15px;
+}
+
+.cart-terms {
+  font-size: 12px;
+  color: #666;
+  margin-bottom: 20px;
+}
+
+.cart-continue-shopping-btn {
+  width: 100%;
+  padding: 12px;
+  background-color: transparent;
+  color: #666;
+  border: 2px solid #ddd;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-bottom: 15px;
+}
+
+.cart-checkout-btn {
+  width: 100%;
+  padding: 15px;
+  background-color: #28a745;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  text-transform: uppercase;
+}
+
+.cart-zipcode-container {
+  margin-top: 25px;
+  padding: 15px;
+  background-color: #f8f9fa;
+  border: 1px solid #e0e0e0;
+  border-radius: 6px;
+}
+
+.cart-zipcode-title {
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.cart-zipcode-input-container {
+  display: flex;
+  align-items: center;
+}
+
+.cart-zipcode-input {
+  width: 120px;
+  padding: 8px 12px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 14px;
+  margin-right: 10px;
+}
+
+.cart-zipcode-check-btn {
+  padding: 8px 16px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 14px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.cart-delivery-message {
+  margin-top: 8px;
+  font-size: 12px;
+  color: #28a745;
+}
+
+/* Footer Styles */
+.footer-red-band {
+  background: #d32f2f;
+  color: white;
+  padding: 20px 0;
+}
+
+.footer-red-content {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.footer-red-item {
+  text-align: center;
+}
+
+.footer-red-icon {
+  font-size: 32px;
+  margin-bottom: 8px;
+  display: block;
+}
+
+.footer-red-text {
+  font-size: 14px;
+  margin: 5px 0;
+}
+
+.footer-grey-section {
+  background: #333;
+  padding: 50px 0;
+}
+
+.footer-grey-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.footer-columns {
+  display: flex;
+  gap: 50px;
+}
+
+.footer-column {
+  flex: 1;
+}
+
+.footer-description {
+  font-size: 16px;
+  color: #ccc;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.footer-brand-name {
+  font-size: 20px;
+  font-weight: bold;
+  color: white;
+}
+
+.footer-column-title {
+  font-size: 18px;
+  font-weight: bold;
+  color: white;
+  margin-bottom: 20px;
+}
+
+.footer-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-list-item {
+  margin-bottom: 8px;
+}
+
+.footer-link {
+  color: #ccc;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.footer-newsletter-text {
+  font-size: 14px;
+  color: #ccc;
+  margin-bottom: 20px;
+}
+
+.footer-email-input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+.footer-signup-btn {
+  background: #d32f2f;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+/* Navbar Styles */
+.navbar-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+  padding: 15px 40px;
+  background: white;
+  border-bottom: 1px solid #ddd;
+  position: relative;
+}
+
+.navbar-dropdown {
+  position: relative;
+}
+
+.navbar-link {
+  text-decoration: none;
+  color: #333;
+  text-transform: uppercase;
+  font-size: 14px;
+  font-weight: normal;
+  cursor: pointer;
+}
+
+.navbar-chevron {
+  font-size: 10px;
+  margin-left: 5px;
+}
+
+.navbar-dropdown-menu {
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 15px;
+  min-width: 200px;
+  z-index: 1000;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  margin-top: 5px;
+}
+
+.navbar-dropdown-item {
+  display: block;
+  padding: 8px 12px;
+  text-decoration: none;
+  color: #333;
+  font-size: 14px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.navbar-instant-delivery {
+  text-decoration: none;
+  color: white;
+  background: red;
+  padding: 8px 15px;
+  border-radius: 5px;
+  text-transform: uppercase;
+  font-size: 12px;
+  font-weight: normal;
+  cursor: pointer;
+}

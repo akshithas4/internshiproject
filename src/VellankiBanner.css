@@ -1,0 +1,29 @@
+.vellanki-banner-container {
+  position: relative;
+  width: 100%;
+}
+
+.vellanki-banner-image {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+}
+
+.vellanki-banner-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  font-size: 48px;
+  font-weight: bold;
+  text-align: center;
+}
+
+.vellanki-banner-title {
+  margin-bottom: 10px;
+}
+
+.vellanki-banner-subtitle {
+  font-style: italic;
+}

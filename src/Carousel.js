@@ -2,6 +2,7 @@ import { useState, useEffect } from 'react';
 import newbanner from './newbanner.webp';
 import giftbannernew from './giftbannernew.webp';
 import hamperbanner from './hamperbanner.webp';
+import './Carousel.css';
 
 function Carousel() {
   const [current, setCurrent] = useState(0);
@@ -31,20 +32,24 @@ function Carousel() {
   };
 
   return (
-    <div style={{ position: 'relative', width: '100%' }}>
-      <div onClick={previous} style={{ position: 'absolute', left: '20px', top: '50%', transform: 'translateY(-50%)', color: 'white', fontSize: '60px', cursor: 'pointer', zIndex: 10, userSelect: 'none' }}>
+    <div className="carousel-container">
+      <button onClick={previous} className="carousel-button carousel-button-prev">
         ‹
-      </div>
+      </button>
 
-      <img src={images[current]} alt="banner" style={{ width: '100%', height: '500px', objectFit: 'cover' }} />
+      <img src={images[current]} alt="banner" className="carousel-image" />
 
-      <div onClick={next} style={{ position: 'absolute', right: '20px', top: '50%', transform: 'translateY(-50%)', color: 'white', fontSize: '60px', cursor: 'pointer', zIndex: 10, userSelect: 'none' }}>
+      <button onClick={next} className="carousel-button carousel-button-next">
         ›
-      </div>
+      </button>
 
-      <div style={{ textAlign: 'center', padding: '10px' }}>
+      <div className="carousel-dots">
         {images.map((img, index) => (
-          <span key={index} onClick={() => setCurrent(index)} style={{ width: '10px', height: '10px', margin: '5px', borderRadius: '50%', background: current === index ? 'black' : 'gray', display: 'inline-block', cursor: 'pointer' }} />
+          <button 
+            key={index} 
+            onClick={() => setCurrent(index)} 
+            className={`carousel-dot ${current === index ? 'carousel-dot-active' : ''}`}
+          />
         ))}
       </div>
     </div>

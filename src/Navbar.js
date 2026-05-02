@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
+import './Navbar.css';
 
 // All product data in one place
 export const productsData = {
@@ -10,7 +11,7 @@ export const productsData = {
         id: 'sweet1', 
         name: 'Kaju Katli', 
         image: require('./sweet1.webp'),
-        images: [require('./sweet1.webp'), require('./sweet1.webp')],
+        images: [require('./sweet1.webp'), require('./sweet2.webp')],
         options: [
           { grams: '250g', price: 250 },
           { grams: '500g', price: 450 },
@@ -21,7 +22,7 @@ export const productsData = {
         id: 'sweet2', 
         name: 'Gulab Jamun', 
         image: require('./sweet2.webp'),
-        images: [require('./sweet2.webp'), require('./sweet2.webp')],
+        images: [require('./sweet2.webp'), require('./sweet3.webp')],
         options: [
           { grams: '250g', price: 200 },
           { grams: '500g', price: 350 },
@@ -59,6 +60,7 @@ export const productsData = {
         id: 'namkeen1', 
         name: 'Mixture', 
         image: require('./namkeen1.webp'),
+        images: [require('./namkeen1.webp'), require('./namkeen1.webp')],
         options: [
           { grams: '250g', price: 150 },
           { grams: '500g', price: 280 },
@@ -69,6 +71,7 @@ export const productsData = {
         id: 'namkeen2', 
         name: 'Bhujia', 
         image: require('./namkeen2.webp'),
+        images: [require('./namkeen2.webp'), require('./namkeen2.webp')],
         options: [
           { grams: '250g', price: 120 },
           { grams: '500g', price: 220 },
@@ -79,6 +82,7 @@ export const productsData = {
         id: 'namkeen3', 
         name: 'Chivda', 
         image: require('./namkeen3.webp'),
+        images: [require('./namkeen3.webp'), require('./namkeen3.webp')],
         options: [
           { grams: '250g', price: 100 },
           { grams: '500g', price: 180 },
@@ -89,6 +93,7 @@ export const productsData = {
         id: 'namkeen4', 
         name: 'Murukku', 
         image: require('./namkeen4.webp'),
+        images: [require('./namkeen4.webp'), require('./namkeen4.webp')],
         options: [
           { grams: '250g', price: 130 },
           { grams: '500g', price: 240 },
@@ -104,6 +109,7 @@ export const productsData = {
         id: 'millet1', 
         name: 'Foxtail Millet', 
         image: require('./millet1.webp'),
+        images: [require('./millet1.webp'), require('./millet1.webp')],
         options: [
           { grams: '500g', price: 80 },
           { grams: '1kg', price: 150 },
@@ -114,6 +120,7 @@ export const productsData = {
         id: 'millet2', 
         name: 'Pearl Millet', 
         image: require('./millet2.webp'),
+        images: [require('./millet2.webp'), require('./millet2.webp')],
         options: [
           { grams: '500g', price: 70 },
           { grams: '1kg', price: 130 },
@@ -124,6 +131,7 @@ export const productsData = {
         id: 'millet3', 
         name: 'Finger Millet', 
         image: require('./millet3.webp'),
+        images: [require('./millet3.webp'), require('./millet3.webp')],
         options: [
           { grams: '500g', price: 90 },
           { grams: '1kg', price: 170 },
@@ -134,6 +142,7 @@ export const productsData = {
         id: 'millet4', 
         name: 'Barnyard Millet', 
         image: require('./millet4.webp'),
+        images: [require('./millet4.webp'), require('./millet4.webp')],
         options: [
           { grams: '500g', price: 100 },
           { grams: '1kg', price: 190 },
@@ -149,6 +158,7 @@ export const productsData = {
         id: 'pickle1', 
         name: 'Mango Pickle', 
         image: require('./pickles1.webp'),
+        images: [require('./pickles1.webp'), require('./pickles1.webp')],
         options: [
           { grams: '250g', price: 120 },
           { grams: '500g', price: 220 },
@@ -159,6 +169,7 @@ export const productsData = {
         id: 'pickle2', 
         name: 'Lemon Pickle', 
         image: require('./pickles2.webp'),
+        images: [require('./pickles2.webp'), require('./pickles2.webp')],
         options: [
           { grams: '250g', price: 100 },
           { grams: '500g', price: 180 },
@@ -169,6 +180,7 @@ export const productsData = {
         id: 'pickle3', 
         name: 'Mixed Pickle', 
         image: require('./pickles3.webp'),
+        images: [require('./pickles3.webp'), require('./pickles3.webp')],
         options: [
           { grams: '250g', price: 110 },
           { grams: '500g', price: 200 },
@@ -179,6 +191,7 @@ export const productsData = {
         id: 'pickle4', 
         name: 'Garlic Pickle', 
         image: require('./pickles4.jpg'),
+        images: [require('./pickles4.jpg'), require('./pickles4.jpg')],
         options: [
           { grams: '250g', price: 130 },
           { grams: '500g', price: 240 },
@@ -194,6 +207,7 @@ export const productsData = {
         id: 'daily1', 
         name: 'Basmati Rice', 
         image: require('./daily1.jpg'),
+        images: [require('./daily1.jpg'), require('./daily1.jpg')],
         options: [
           { grams: '1kg', price: 150 },
           { grams: '5kg', price: 700 },
@@ -204,6 +218,7 @@ export const productsData = {
         id: 'daily2', 
         name: 'Toor Dal', 
         image: require('./daily2.webp'),
+        images: [require('./daily2.webp'), require('./daily2.webp')],
         options: [
           { grams: '500g', price: 80 },
           { grams: '1kg', price: 150 },
@@ -214,6 +229,7 @@ export const productsData = {
         id: 'daily3', 
         name: 'Sunflower Oil', 
         image: require('./daily3.webp'),
+        images: [require('./daily3.webp'), require('./daily3.webp')],
         options: [
           { grams: '1L', price: 180 },
           { grams: '2L', price: 350 },
@@ -224,6 +240,7 @@ export const productsData = {
         id: 'daily4', 
         name: 'Wheat Flour', 
         image: require('./daily4.webp'),
+        images: [require('./daily4.webp'), require('./daily4.webp')],
         options: [
           { grams: '1kg', price: 50 },
           { grams: '5kg', price: 230 },
@@ -243,64 +260,22 @@ function Navbar() {
   const navigate = useNavigate();
 
   return (
-    <nav style={{
-      display: 'flex',
-      justifyContent: 'center',
-      alignItems: 'center',
-      gap: '50px',
-      padding: '15px 40px',
-      background: 'white',
-      borderBottom: '1px solid #ddd',
-      position: 'relative'
-    }}>
+    <nav className="navbar">
       <div 
+        className="navbar-item"
         onMouseEnter={() => setShowSweets(true)} 
         onMouseLeave={() => setShowSweets(false)}
-        style={{ position: 'relative' }}
       >
-        <span 
-          onClick={() => navigate('/sweets')} 
-          style={{
-            textDecoration: 'none',
-            color: '#333',
-            textTransform: 'uppercase',
-            fontSize: '14px',
-            fontWeight: 'normal',
-            cursor: 'pointer'
-          }}
-        >
-          Sweets <i className="bi bi-chevron-down" style={{ fontSize: '10px', marginLeft: '5px' }}></i>
+        <span onClick={() => navigate('/sweets')} className="navbar-link">
+          Sweets <i className="bi bi-chevron-down navbar-icon"></i>
         </span>
         {showSweets && (
-          <div style={{
-            position: 'absolute',
-            top: '100%',
-            left: '50%',
-            transform: 'translateX(-50%)',
-            background: 'white',
-            border: '1px solid #ddd',
-            borderRadius: '6px',
-            padding: '15px',
-            minWidth: '200px',
-            zIndex: 1000,
-            boxShadow: '0 4px 12px rgba(0,0,0,0.15)',
-            marginTop: '5px'
-          }}>
+          <div className="navbar-dropdown">
             {productsData.sweets.items.map(item => (
               <span 
                 key={item.id}
                 onClick={() => navigate('/sweets')} 
-                style={{
-                  display: 'block',
-                  padding: '8px 12px',
-                  textDecoration: 'none',
-                  color: '#333',
-                  fontSize: '14px',
-                  borderRadius: '4px',
-                  cursor: 'pointer'
-                }}
-                onMouseEnter={(e) => e.target.style.backgroundColor = '#f8f9fa'}
-                onMouseLeave={(e) => e.target.style.backgroundColor = 'transparent'}
+                className="navbar-dropdown-item"
               >
                 {item.name}
               </span>
@@ -310,53 +285,20 @@ function Navbar() {
       </div>
 
       <div 
+        className="navbar-item"
         onMouseEnter={() => setShowNamekeen(true)} 
         onMouseLeave={() => setShowNamekeen(false)}
-        style={{ position: 'relative' }}
       >
-        <span 
-          onClick={() => navigate('/namkeen')} 
-          style={{
-            textDecoration: 'none',
-            color: '#333',
-            textTransform: 'uppercase',
-            fontSize: '14px',
-            fontWeight: 'normal',
-            cursor: 'pointer'
-          }}
-        >
-          Namkeen <i className="bi bi-chevron-down" style={{ fontSize: '10px', marginLeft: '5px' }}></i>
+        <span onClick={() => navigate('/namkeen')} className="navbar-link">
+          Namkeen <i className="bi bi-chevron-down navbar-icon"></i>
         </span>
         {showNamekeen && (
-          <div style={{
-            position: 'absolute',
-            top: '100%',
-            left: '50%',
-            transform: 'translateX(-50%)',
-            background: 'white',
-            border: '1px solid #ddd',
-            borderRadius: '6px',
-            padding: '15px',
-            minWidth: '200px',
-            zIndex: 1000,
-            boxShadow: '0 4px 12px rgba(0,0,0,0.15)',
-            marginTop: '5px'
-          }}>
+          <div className="navbar-dropdown">
             {productsData.namkeen.items.map(item => (
               <span 
                 key={item.id}
                 onClick={() => navigate('/namkeen')} 
-                style={{
-                  display: 'block',
-                  padding: '8px 12px',
-                  textDecoration: 'none',
-                  color: '#333',
-                  fontSize: '14px',
-                  borderRadius: '4px',
-                  cursor: 'pointer'
-                }}
-                onMouseEnter={(e) => e.target.style.backgroundColor = '#f8f9fa'}
-                onMouseLeave={(e) => e.target.style.backgroundColor = 'transparent'}
+                className="navbar-dropdown-item"
               >
                 {item.name}
               </span>
@@ -366,53 +308,20 @@ function Navbar() {
       </div>
 
       <div 
+        className="navbar-item"
         onMouseEnter={() => setShowMillets(true)} 
         onMouseLeave={() => setShowMillets(false)}
-        style={{ position: 'relative' }}
       >
-        <span 
-          onClick={() => navigate('/millets')} 
-          style={{
-            textDecoration: 'none',
-            color: '#333',
-            textTransform: 'uppercase',
-            fontSize: '14px',
-            fontWeight: 'normal',
-            cursor: 'pointer'
-          }}
-        >
-          Millets <i className="bi bi-chevron-down" style={{ fontSize: '10px', marginLeft: '5px' }}></i>
+        <span onClick={() => navigate('/millets')} className="navbar-link">
+          Millets <i className="bi bi-chevron-down navbar-icon"></i>
         </span>
         {showMillets && (
-          <div style={{
-            position: 'absolute',
-            top: '100%',
-            left: '50%',
-            transform: 'translateX(-50%)',
-            background: 'white',
-            border: '1px solid #ddd',
-            borderRadius: '6px',
-            padding: '15px',
-            minWidth: '200px',
-            zIndex: 1000,
-            boxShadow: '0 4px 12px rgba(0,0,0,0.15)',
-            marginTop: '5px'
-          }}>
+          <div className="navbar-dropdown">
             {productsData.millets.items.map(item => (
               <span 
                 key={item.id}
                 onClick={() => navigate('/millets')} 
-                style={{
-                  display: 'block',
-                  padding: '8px 12px',
-                  textDecoration: 'none',
-                  color: '#333',
-                  fontSize: '14px',
-                  borderRadius: '4px',
-                  cursor: 'pointer'
-                }}
-                onMouseEnter={(e) => e.target.style.backgroundColor = '#f8f9fa'}
-                onMouseLeave={(e) => e.target.style.backgroundColor = 'transparent'}
+                className="navbar-dropdown-item"
               >
                 {item.name}
               </span>
@@ -422,53 +331,20 @@ function Navbar() {
       </div>
 
       <div 
+        className="navbar-item"
         onMouseEnter={() => setShowPickles(true)} 
         onMouseLeave={() => setShowPickles(false)}
-        style={{ position: 'relative' }}
       >
-        <span 
-          onClick={() => navigate('/pickles')} 
-          style={{
-            textDecoration: 'none',
-            color: '#333',
-            textTransform: 'uppercase',
-            fontSize: '14px',
-            fontWeight: 'normal',
-            cursor: 'pointer'
-          }}
-        >
-          Pickles <i className="bi bi-chevron-down" style={{ fontSize: '10px', marginLeft: '5px' }}></i>
+        <span onClick={() => navigate('/pickles')} className="navbar-link">
+          Pickles <i className="bi bi-chevron-down navbar-icon"></i>
         </span>
         {showPickles && (
-          <div style={{
-            position: 'absolute',
-            top: '100%',
-            left: '50%',
-            transform: 'translateX(-50%)',
-            background: 'white',
-            border: '1px solid #ddd',
-            borderRadius: '6px',
-            padding: '15px',
-            minWidth: '200px',
-            zIndex: 1000,
-            boxShadow: '0 4px 12px rgba(0,0,0,0.15)',
-            marginTop: '5px'
-          }}>
+          <div className="navbar-dropdown">
             {productsData.pickles.items.map(item => (
               <span 
                 key={item.id}
                 onClick={() => navigate('/pickles')} 
-                style={{
-                  display: 'block',
-                  padding: '8px 12px',
-                  textDecoration: 'none',
-                  color: '#333',
-                  fontSize: '14px',
-                  borderRadius: '4px',
-                  cursor: 'pointer'
-                }}
-                onMouseEnter={(e) => e.target.style.backgroundColor = '#f8f9fa'}
-                onMouseLeave={(e) => e.target.style.backgroundColor = 'transparent'}
+                className="navbar-dropdown-item"
               >
                 {item.name}
               </span>
@@ -478,53 +354,20 @@ function Navbar() {
       </div>
 
       <div 
+        className="navbar-item"
         onMouseEnter={() => setShowDailyEssentials(true)} 
         onMouseLeave={() => setShowDailyEssentials(false)}
-        style={{ position: 'relative' }}
       >
-        <span 
-          onClick={() => navigate('/daily-essentials')} 
-          style={{
-            textDecoration: 'none',
-            color: '#333',
-            textTransform: 'uppercase',
-            fontSize: '14px',
-            fontWeight: 'normal',
-            cursor: 'pointer'
-          }}
-        >
-          Daily Essentials <i className="bi bi-chevron-down" style={{ fontSize: '10px', marginLeft: '5px' }}></i>
+        <span onClick={() => navigate('/daily-essentials')} className="navbar-link">
+          Daily Essentials <i className="bi bi-chevron-down navbar-icon"></i>
         </span>
         {showDailyEssentials && (
-          <div style={{
-            position: 'absolute',
-            top: '100%',
-            left: '50%',
-            transform: 'translateX(-50%)',
-            background: 'white',
-            border: '1px solid #ddd',
-            borderRadius: '6px',
-            padding: '15px',
-            minWidth: '200px',
-            zIndex: 1000,
-            boxShadow: '0 4px 12px rgba(0,0,0,0.15)',
-            marginTop: '5px'
-          }}>
+          <div className="navbar-dropdown">
             {productsData.dailyEssentials.items.map(item => (
               <span 
                 key={item.id}
                 onClick={() => navigate('/daily-essentials')} 
-                style={{
-                  display: 'block',
-                  padding: '8px 12px',
-                  textDecoration: 'none',
-                  color: '#333',
-                  fontSize: '14px',
-                  borderRadius: '4px',
-                  cursor: 'pointer'
-                }}
-                onMouseEnter={(e) => e.target.style.backgroundColor = '#f8f9fa'}
-                onMouseLeave={(e) => e.target.style.backgroundColor = 'transparent'}
+                className="navbar-dropdown-item"
               >
                 {item.name}
               </span>
@@ -533,49 +376,12 @@ function Navbar() {
         )}
       </div>
 
-      <span 
-        onClick={() => navigate('/chilli-powder')} 
-        style={{
-          textDecoration: 'none',
-          color: '#333',
-          textTransform: 'uppercase',
-          fontSize: '14px',
-          fontWeight: 'normal',
-          cursor: 'pointer'
-        }}
-      >
+      <span onClick={() => navigate('/chilli-powder')} className="navbar-link">
         Chilli Powder
       </span>
       
-      <span 
-        onClick={() => navigate('/gift-packs')} 
-        style={{
-          textDecoration: 'none',
-          color: '#333',
-          textTransform: 'uppercase',
-          fontSize: '14px',
-          fontWeight: 'normal',
-          cursor: 'pointer'
-        }}
-      >
+      <span onClick={() => navigate('/gift-packs')} className="navbar-link">
         Gift Packs
-      </span>
-      
-      <span 
-        onClick={() => navigate('/instant-delivery')} 
-        style={{
-          textDecoration: 'none',
-          color: 'white',
-          background: 'red',
-          padding: '8px 15px',
-          borderRadius: '5px',
-          textTransform: 'uppercase',
-          fontSize: '12px',
-          fontWeight: 'normal',
-          cursor: 'pointer'
-        }}
-      >
-        Instant Delivery
       </span>
     </nav>
   );
